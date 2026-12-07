@@ -26,7 +26,7 @@ RUN --mount=type=cache,target=/go/pkg/mod/ \
     -o /server ./cmd/server
 
 #################### RUNTIME ###############################
-FROM alpine:3.24
+FROM alpine:3.25
 
 ARG BUILD_DATE
 ARG BUILD_VERSION
